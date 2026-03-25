@@ -1,0 +1,6 @@
+synsql_full.parquet
+processed/
+*.pyc
+*.parquet
+part_aa
+part_ab
