@@ -1,8 +1,7 @@
-# Text-to-SQL SLM — Modular Project
-
+# T2S
 ## Folder Structure
 ```
-t2s/
+<!-- t2s/
 ├── configs/
 │   └── config.py           # ModelConfig, TrainConfig
 ├── data/
@@ -24,7 +23,7 @@ t2s/
 │   ├── finetune.py         # fine-tune from checkpoint
 │   └── evaluate_spider.py  # Spider benchmark evaluation
 └── README.md
-```
+``` -->
 
 ## Usage
 
